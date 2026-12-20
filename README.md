@@ -119,6 +119,12 @@ splits/
 ```
 Each CSV file must contain a single column named pid, which lists all patient IDs included in that split. You can find example CSV files in the `splits` folder of the repository. We also provide sample code to generate the splits in the `./notebook/create_splits.ipynb`.
 
+The splits used in our study have been uploaded to Google Drive: [link](https://drive.google.com/drive/folders/1bupHivj_2wtGqI-PCxixBka__mjXe94h?usp=drive_link).
+```bash
+# You can also download it using gdown
+gdown --folder 'https://drive.google.com/drive/folders/1bupHivj_2wtGqI-PCxixBka__mjXe94h?usp=drive_link'
+```
+
 ## :brain:Model Training and Inference
 ### 1. :arrow_forward:Run Training
 
